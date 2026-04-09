@@ -1,0 +1,161 @@
+/* Genel Butik Teması */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdfbf7; /* Kırık beyaz / krem arka plan */
+    color: #4a4a4a; /* Göz yormayan koyu gri metin */
+    margin: 0;
+    padding: 0;
+}
+
+/* Üst Menü (Header) */
+.navbar {
+    background-color: #d4b5b0; /* Pudra / Gül kurusu tonu */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.navbar h1 {
+    margin: 0;
+    color: #fff;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+
+/* Ürünlerin Listelendiği Alan */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px 20px;
+    justify-content: center;
+}
+
+/* Tekil Ürün Kartı */
+.urun-karti {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    width: 280px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.urun-karti:hover {
+    transform: translateY(-5px); /* Üzerine gelince hafif yukarı kalkar */
+}
+
+.urun-karti img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover; /* Resmi bozmadan kırparak sığdırır */
+}
+
+.urun-bilgi {
+    padding: 15px;
+    text-align: center;
+}
+
+.urun-bilgi h3 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.urun-bilgi p {
+    font-size: 14px;
+    color: #777;
+    height: 40px; /* Açıklamaların aynı hizada durması için */
+    overflow: hidden;
+}
+
+.fiyat {
+    color: #d4b5b0;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+/* Menü Linkleri */
+.menu {
+    margin-top: 15px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.ayirici {
+    color: #fff;
+    margin: 0 10px;
+}
+
+/* Form Sayfaları (Giriş/Kayıt) İçin Özel Kutu */
+.form-kutu {
+    background: #fff;
+    width: 350px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.form-kutu h2 {
+    color: #d4b5b0;
+    margin-bottom: 20px;
+}
+
+.form-kutu input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-kutu button {
+    width: 98%;
+    background-color: #d4b5b0;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-kutu button:hover {
+    background-color: #c29d98;
+}
+
+.hata-mesaji {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* İlan Ekleme Formu Özel Ayarları */
+.form-kutu select, .form-kutu input[type="file"] {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #fdfbf7;
+    color: #4a4a4a;
+}

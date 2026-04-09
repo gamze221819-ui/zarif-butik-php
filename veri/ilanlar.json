@@ -1,0 +1,172 @@
+[
+    {
+        "id": 1,
+        "satici": "Zarif Butik Admin",
+        "baslik": "Mor Şal",
+        "aciklama": "Yaz aylarında terletmez, tok duruşlu premium şifon şal.",
+        "fiyat": "250",
+        "kategori": "Şallar",
+        "resim": "img\/sal1.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 2,
+        "satici": "Ayşe Yılmaz",
+        "baslik": "Beyaz Şal",
+        "aciklama": "Özel günler için %100 saf ipek, kayma yapmaz.",
+        "fiyat": "850",
+        "kategori": "Şallar",
+        "resim": "img\/sal2.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 3,
+        "satici": "Merve K.",
+        "baslik": "Sarı Pamuk Şal",
+        "aciklama": "Günlük kullanıma çok uygun, ütü gerektirmez.",
+        "fiyat": "150",
+        "kategori": "Şallar",
+        "resim": "img\/sal3.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 4,
+        "satici": "Zeynep",
+        "baslik": "Siyah Elbise",
+        "aciklama": "Sadece bir düğünde giyildi. Kuru temizlemesi yapıldı.",
+        "fiyat": "1200",
+        "kategori": "Kıyafetler",
+        "resim": "img\/resim1.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 5,
+        "satici": "Zarif Butik Admin",
+        "baslik": "Gri Elbise",
+        "aciklama": "Medine ipeği kumaşından, tiril tiril, terletmez.",
+        "fiyat": "950",
+        "kategori": "Kıyafetler",
+        "resim": "img\/resim2.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 6,
+        "satici": "Elif",
+        "baslik": "Yeşil Elbise",
+        "aciklama": "Bahar ayları için harika bir parça, bol kesim.",
+        "fiyat": "450",
+        "kategori": "Kıyafetler",
+        "resim": "img\/resim3.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 7,
+        "satici": "Takı Dünyası",
+        "baslik": "Gümüş Baget Kolye",
+        "aciklama": "925 ayar gümüş, kararma yapmaz garantili.",
+        "fiyat": "650",
+        "kategori": "Kolyeler",
+        "resim": "img\/kolye1.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 8,
+        "satici": "Zarif Butik Admin",
+        "baslik": "Gerçek İnci Detaylı Kolye",
+        "aciklama": "Zarif tasarımlı, tatlı su incisi.",
+        "fiyat": "890",
+        "kategori": "Kolyeler",
+        "resim": "img\/kolye2.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 9,
+        "satici": "Ayşe Yılmaz",
+        "baslik": "Minimal Altın Kaplama Kolye",
+        "aciklama": "Suya dayanıklı, antialerjik zincir.",
+        "fiyat": "350",
+        "kategori": "Kolyeler",
+        "resim": "img\/kolye3.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 10,
+        "satici": "Zeynep",
+        "baslik": "Rose Gold Hasır Saat",
+        "aciklama": "Kordonu ayarlanabilir, şık ve zarif.",
+        "fiyat": "750",
+        "kategori": "Saatler",
+        "resim": "img\/saat1.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 11,
+        "satici": "Saatçi",
+        "baslik": "Saat + Bileklik",
+        "aciklama": "Sade ve şık tasarım, pilleri yeni değiştirildi.",
+        "fiyat": "400",
+        "kategori": "Saatler",
+        "resim": "img\/saat2.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 12,
+        "satici": "Zarif Butik Admin",
+        "baslik": "Su geçirmez saat",
+        "aciklama": "Su geçirmez (3 ATM), paslanmaz çelik.",
+        "fiyat": "1100",
+        "kategori": "Saatler",
+        "resim": "img\/saat3.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 13,
+        "satici": "Elif",
+        "baslik": "Doğal Taşlı Şans Bilekliği",
+        "aciklama": "Ametist ve kuvars taşlarından özel tasarım.",
+        "fiyat": "220",
+        "kategori": "Bileklikler",
+        "resim": "img\/bileklik1.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 14,
+        "satici": "Takı Dünyası",
+        "baslik": "Halka bileklik",
+        "aciklama": "Kararmaz çelikten üretilmiştir, her bileğe uyar.",
+        "fiyat": "380",
+        "kategori": "Bileklikler",
+        "resim": "img\/bileklik2.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 15,
+        "satici": "Merve K.",
+        "baslik": "İkili İnce Zincir Bileklik",
+        "aciklama": "Birlikte veya ayrı ayrı takılabilir.",
+        "fiyat": "190",
+        "kategori": "Bileklikler",
+        "resim": "img\/bileklik3.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 1775736669,
+        "satici": "Rümeysa",
+        "baslik": "Az kullanılmış Bileklik",
+        "aciklama": "Çok az kullanıldı. ",
+        "fiyat": "300",
+        "kategori": "Bileklikler",
+        "resim": "img\/1775736669_su-yolu-baget-tasli-gumus-kadin-bileklik-5423-23-O.jpg",
+        "tarih": "09.04.2026"
+    },
+    {
+        "id": 1775738596,
+        "satici": "gamze",
+        "baslik": "siyah jakar şal",
+        "aciklama": "etiketi üzerinde sıfır şal",
+        "fiyat": "350",
+        "kategori": "Şallar",
+        "resim": "img\/1775738596_şakar şal.jpeg",
+        "tarih": "09.04.2026"
+    }
+]
